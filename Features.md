@@ -1,11 +1,3 @@
-<ul>
-  <li>Features
-    <ul>
-      <li>HTML Blocks</li>
-      <li>Sub-page two</li>
-    </ul>
-</li>
-</ul>
 1. **Variable Headings:** Heading sizes will depend on screen size, meaning they adapt to mobile phones, tablets, as well as different computer screen sizes! You can change the sizing in the Style Settings Options!
 <p align=center><img src="https://user-images.githubusercontent.com/91087143/139746916-80d2997f-1823-463e-9bbb-21417fafa575.gif" alt="Variable Headings" width=95% </p>
 
