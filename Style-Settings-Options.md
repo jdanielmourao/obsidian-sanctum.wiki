@@ -1,0 +1,73 @@
+- Colors
+    - Dark Mode Contrast Code Background
+    - Accent Colors
+        - Light Mode Accent Color
+        - Dark Mode Accent Color
+        - Text accent hover color
+    - Hightlight Colors
+        - Highlight 1
+        - Hightlight 1 Text
+        - Highlight 2
+        - Highlight 2 Text
+        - Highlight 3
+        - Highlight 3 Text
+    - Graph Colors
+        - Active Note Node Color
+        - Tag Node Color
+        - Attachment Node Color
+- Typography
+    - Preview Mode Line Width
+    - Fonts
+        - Preview Mode Font
+        - Edit Mode Font
+        - UI Font
+        - Monospace Font
+    - Headings
+        - Heading Font
+        - Heading 1 Size
+        - Heading 2 Size
+        - Heading 3 Size
+        - Heading 4 Size
+        - Heading 5 Size
+        - Heading 6 Size
+- Elements
+    - Hide Frontmatter
+    - Status Bar on Top
+    - Tab Header Icon Side Padding
+    - File Explorer
+        - Show Vault Name
+        - Left Nav Arrows
+        - File Explorer Relationship Lines
+        - No File Icons
+        - No Folder Icons
+        - Show Full Titles
+    - Modals
+        - Settings Modal Width
+        - Community Themes Modal Width
+        - Community Plugins Modal Width
+    - Scrollbars
+        - No Scrollbar in Global Search
+        - No Scrollbar in Notes
+        - No Scrollbar in File Explorer
+        - No Scrollbar in Modal
+- Features
+    -  `<hr>` (“---”) Options
+    - Edit Mode Tasks
+    - Footnote Title
+    - Footnotes Heading
+    - Wrap Note Titles
+    - Wrap Kanban Lanes
+    - Tables
+        - Table Max Width
+        - Center Tables
+        - Alternate Dataview Tables
+    - Sidenotes
+        - Sidenote Options
+        - Inner Sidenote Options
+    - Relationship Lines
+        - Relationship Lines
+        - Alternating Relationship Lines Colors
+- Advanced Options
+    - No Background Blur
+    - Disable Animations
+    - Default Icons
